@@ -1,0 +1,11 @@
+streamlit
+SpeechRecognition
+pyaudio
+deep-translator
+langdetect
+pydub
+numpy
+pandas
+plotly
+python-dateutil
+watchdog

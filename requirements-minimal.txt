@@ -1,0 +1,11 @@
+# Alternative requirements with more stable packages
+streamlit
+SpeechRecognition
+pyaudio
+googletrans==3.1.0b2
+langdetect
+pydub
+numpy
+plotly
+pandas
+python-dateutil
